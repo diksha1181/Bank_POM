@@ -26,7 +26,7 @@ class DepositFunctions(DepositObjects):
         elem1.click()
         select = Select(elem1)
         time.sleep(3)
-        with open("config.txt", "r") as f:
+        with open("config.py", "r") as f:
             full_name = f.read().strip()
         select.select_by_visible_text(full_name)
 

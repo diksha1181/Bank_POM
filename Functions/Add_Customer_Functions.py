@@ -39,7 +39,7 @@ class AddCustomerFunctions(AddCustomerObjects):
         time.sleep(3)
 
         full_name = self.first_name + " " + last_name
-        with open("config.txt", "w") as f:
+        with open("config.py", "w") as f:
             f.write(full_name)
 
     def enter_code(self):

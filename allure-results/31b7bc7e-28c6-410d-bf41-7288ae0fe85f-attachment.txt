@@ -1,0 +1,4 @@
+Printing the details of transactions
+Date-Time Amount Transaction Type
+Jan 28, 2026 12:04:46 PM 1000 Credit
+Jan 28, 2026 12:05:00 PM 500 Debit

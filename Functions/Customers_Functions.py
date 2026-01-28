@@ -19,7 +19,7 @@ class CustomersFunctions(CustomersObjects):
         time.sleep(3)
 
     def read_first_name_from_config(self):
-        with open("config.txt", "r") as f:
+        with open("config.py", "r") as f:
             full_name = f.read().strip()
             return full_name.split()[0]
 

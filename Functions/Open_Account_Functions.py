@@ -22,7 +22,7 @@ class OpenAccountFunctions(OpenAccountObjects):
         time.sleep(3)
         elem1 = self.wait.until(EC.element_to_be_clickable(self.customer))
         select = Select(elem1)
-        with open("config.txt", "r") as f:
+        with open("config.py", "r") as f:
             full_name = f.read().strip()
         select.select_by_visible_text(full_name)
         time.sleep(4)

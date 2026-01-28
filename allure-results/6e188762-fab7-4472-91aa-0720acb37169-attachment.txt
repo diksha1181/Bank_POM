@@ -1,0 +1,2 @@
+Form opened
+Alert Text : Customer added successfully with customer id :6
